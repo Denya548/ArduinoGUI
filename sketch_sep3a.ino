@@ -22,7 +22,6 @@ char cursor[2] = "<";
 long int currentPath = 4;
 
 void setup() {
-
   dirs[0] = 1;
     dirs[1] = 11;
       dirs[2] = 111;
